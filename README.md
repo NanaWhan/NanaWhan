@@ -1,17 +1,43 @@
 <h1 align="center">Hi 👋, I'm Cherish Banini Seinty</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;Building+Great+Solutions&center=true&width=380&height=45">
+  <img alt="Backends in .NET. Web apps in Next.js and Nuxt. Open source tools for AI agents." src="https://readme-typing-svg.herokuapp.com/?lines=Backends+in+.NET;Web+apps+in+Next.js+and+Nuxt;Open+source+tools+for+AI+agents&center=true&vCenter=true&color=A371F7&size=22&width=460&height=45">
 </p>
 
-##  About Me
-Senior Full Stack Engineer specializing in architecting scalable, cloud-native platforms and high-availability services. I lead end-to-end delivery across distributed systems, from system design and data modeling to performance tuning and production operations. Currently delivering a banking platform that serves 100K+ daily users.
+## About Me
+I write code from the Southern Air Temple. The wifi is better than you'd think.
 
-### 🎯 Current Focus
-- Leading microservices architecture and platform evolution
-- Designing resilient, observable cloud-native systems
-- Optimizing performance for high-throughput workloads
-- Building reliable real-time data processing pipelines
+I'm a backend engineer who knows too much frontend. So far that's got me into government apps, credit scores, car rentals and mission planning software. Lately I'm deep into AI agents and getting them to do real work.
+
+Have a look around, and say hi if you're building something fun.
+
+## 🚀 What I've worked on
+
+### [GovCitizen](https://citizen.gov.gh/)
+Ghana's citizen services app, with 34 microservices and **100K+ daily users**. On the Hubtel team, I worked on the credit score, property rate, business permit and checkout services, and on Ghana Card verification in the web portal.<br>
+`.NET` `Next.js` `Redis` `Azure DevOps`
+
+### [MyCreditScore](https://mycreditscore.com.gh/)
+Credit scores, loans and disputes. I fixed a bug that showed people outdated scores, by changing the order of the database, Kafka and Redis updates.<br>
+`.NET` `Kafka` `Akka.NET` `Elasticsearch` `Next.js`
+
+### [Global Horizons](https://glohorizonsgh.vercel.app/)
+A booking site for a travel agency that has served **15,000+ travelers**. I built all of it: the site, the admin, the API and the payments.<br>
+`ASP.NET Core` `Akka.NET` `Nuxt`
+
+### [RentUrRide](https://renturride-frontend.vercel.app/)
+Car rental in Ghana, paid with Mobile Money or card. I built this one on my own too, with locks so two people can't book the same car.<br>
+`.NET` `Next.js`
+
+## 🛠️ Open source
+
+Skills I made for AI coding agents:
+
+- **[claude-cursor-collab](https://github.com/NanaWhan/claude-cursor-collab)**: one AI plans and reviews, another writes the code, and a separate run can test it
+- **[api-explorer](https://github.com/NanaWhan/api-explorer)**: work out how a web app's API works when the docs are missing, and use it safely
+- **[raw-to-reel](https://github.com/NanaWhan/raw-to-reel)**: a Python and ffmpeg pipeline that turns raw phone clips into a finished video
+
+I also got [a change merged into OpenTelemetry](https://github.com/open-telemetry/semantic-conventions-genai/pull/890), clearing up how AI agent token usage should be counted.
 
 ## 💻 Tech Stack
 
